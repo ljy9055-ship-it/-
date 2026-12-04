@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Story Database
   m_EditorClassIdentifier: 
   nodes:
+  - {fileID: 11400000, guid: ed8032364ff2dd44a9e07541c73f5cb0, type: 2}
   - {fileID: 11400000, guid: 7d0446bf99f9f5441b0e5dc3144f4a06, type: 2}
   - {fileID: 11400000, guid: 82f3e53c2e900e84cb2f9b39b6a90ba7, type: 2}
   - {fileID: 11400000, guid: 774134e2399aab7479cb8ca754a8761d, type: 2}
@@ -31,7 +32,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 672e34344a1e59648a6735aa761be836, type: 2}
   - {fileID: 11400000, guid: 31572febb9112c541aaa677f1f9ac92f, type: 2}
   - {fileID: 11400000, guid: 13cb49809aef2ea46838a99136a0431f, type: 2}
-  - {fileID: 11400000, guid: 74c3f069dda2e134b8272e15d81077de, type: 2}
   - {fileID: 11400000, guid: 312e1e80f7d950f4d91c89e8b9db47b4, type: 2}
   - {fileID: 11400000, guid: 14973197731ae6a4e96f39502fa168f0, type: 2}
   - {fileID: 11400000, guid: afc403c1d0202b7409949d59f1cb63ea, type: 2}
@@ -175,6 +175,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 955f82ae48641144aa3013e2c3668726, type: 2}
   - {fileID: 11400000, guid: 85937e69e98178d4a910b2ac3ee53095, type: 2}
   - {fileID: 11400000, guid: 13e585528a592d64e98db74b757eae02, type: 2}
+  - {fileID: 11400000, guid: 74c3f069dda2e134b8272e15d81077de, type: 2}
   - {fileID: 11400000, guid: baef93910ac49b94ca8d1a2b2087b388, type: 2}
   - {fileID: 11400000, guid: 09c21ea73035284429386daa2c52e7ce, type: 2}
   - {fileID: 11400000, guid: 0b1501c3d792b4e49ab032d66ac14e54, type: 2}

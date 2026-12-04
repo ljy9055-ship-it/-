@@ -14,12 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemGiveAmount: 1
   nodeType: 0
-  nextNode: {fileID: 0}
+  nextNode: {fileID: 11400000, guid: 85937e69e98178d4a910b2ac3ee53095, type: 2}
   nodeId: 11111111
   storyText: "\"\uBB3C\uB860\uC785\uB2C8\uB2E4. \uB2E4\uB9CC \uC5B4\uB514\uC5D0 \uACC4\uC2DC\uB294\uC9C0
     \uC54C\uC544\uC57C \uC800\uD76C\uB3C4 \uB3C4\uC640\uB4DC\uB9B4 \uC218 \uC788\uC744
     \uAC83 \uAC19\uC2B5\uB2C8\uB2E4.\""
-  backgroundImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: 15f51d61130501947809b9c538216a66, type: 3}
   hpChange: 0
   goldChange: 0
   attackChange: 0

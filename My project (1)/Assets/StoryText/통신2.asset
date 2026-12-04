@@ -14,12 +14,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemGiveAmount: 1
   nodeType: 0
-  nextNode: {fileID: 0}
+  nextNode: {fileID: 11400000, guid: 955f82ae48641144aa3013e2c3668726, type: 2}
   nodeId: 0602
   storyText: "???:\uC5EC\uBCF4\uC138\uC694? \uAC70\uAE30 \uB204\uAD6C \uC788\uC2B5\uB2C8\uAE4C?"
   backgroundImage: {fileID: 21300000, guid: 15f51d61130501947809b9c538216a66, type: 3}
   hpChange: 0
   goldChange: 0
+  attackChange: 0
+  defenseChange: 0
+  maxHpChange: 0
   itemToGive: {fileID: 0}
   enemy: {fileID: 0}
   victoryNode: {fileID: 0}

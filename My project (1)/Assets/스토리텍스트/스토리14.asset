@@ -15,9 +15,10 @@ MonoBehaviour:
   itemGiveAmount: 1
   nodeType: 0
   nextNode: {fileID: 0}
-  nodeId: 
-  storyText: 
-  backgroundImage: {fileID: 0}
+  nodeId: 14141414
+  storyText: "[\uC0C8 \uBAA9\uD45C:\uC758\uBB38\uC758 \uC0DD\uC874\uC790\uAC00 \uC5B8\uAE09\uD55C
+    \uAE30\uCC28\uC5ED\uC744 \uCC3E\uC544\uB77C]"
+  backgroundImage: {fileID: 21300000, guid: 15f51d61130501947809b9c538216a66, type: 3}
   hpChange: 0
   goldChange: 0
   attackChange: 0
