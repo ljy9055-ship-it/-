@@ -200,7 +200,7 @@ MonoBehaviour:
     requiredItem: {fileID: 0}
     requiredItemCount: 1
     requiredGold: 0
-    requiredEventId: 0309
+    requiredEventId: 
     hpChange: 0
     goldChange: 0
     itemToGive: {fileID: 0}

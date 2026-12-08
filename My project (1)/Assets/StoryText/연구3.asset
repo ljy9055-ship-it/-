@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemGiveAmount: 1
   nodeType: 0
-  nextNode: {fileID: 11400000, guid: eb5e5d7c00e39e043bf8cfbd6a344621, type: 2}
+  nextNode: {fileID: 11400000, guid: a29d767f36fd2c8418dd634c33ef4217, type: 2}
   nodeId: 0307
   storyText: "\uB178\uC544:\uAD6C\uD574\uC8FC\uC2E0 \uACE8\uB4DC\uB85C \uD1B5\uC2E0\uD0D1\uC744
     \uBCF5\uAD6C\uD574\uB0C8\uC5B4\uC694!"
