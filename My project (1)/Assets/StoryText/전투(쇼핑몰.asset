@@ -30,10 +30,12 @@ MonoBehaviour:
   defeatNode: {fileID: 0}
   escapeNode: {fileID: 0}
   choices:
-  - buttonText: 
+  - buttonText: "\uB098\uC544\uAC04\uB2E4"
     nextNode: {fileID: 0}
-    useRandomNextNode: 0
-    randomNextNodes: []
+    useRandomNextNode: 1
+    randomNextNodes:
+    - {fileID: 11400000, guid: 3f3f01b88dc4a034fbaa19856b5808c3, type: 2}
+    - {fileID: 11400000, guid: 71fb0f0dd0478f747bc2d960565c6eeb, type: 2}
     requiredItem: {fileID: 0}
     requiredItemCount: 0
     requiredGold: 0

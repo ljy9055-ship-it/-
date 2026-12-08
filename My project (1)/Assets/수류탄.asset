@@ -16,10 +16,10 @@ MonoBehaviour:
   itemName: "\uC218\uB958\uD0C4"
   description: 
   icon: {fileID: 0}
-  itemType: 0
-  usableInBattle: 0
+  itemType: 1
+  usableInBattle: 1
   consumable: 1
   healAmount: 0
-  damageAmount: 0
+  damageAmount: 150
   attackBuff: 0
   defenseBuff: 0

@@ -17,10 +17,13 @@ MonoBehaviour:
   nextNode: {fileID: 11400000, guid: 57dcbcd3d45d2f14ba6578db80323067, type: 2}
   nodeId: 0621
   storyText: "\uB85C\uBE48:\uC815\uCC30\uC744 \uD558\uACE0 \uB3CC\uC544\uC654\uB2E4."
-  backgroundImage: {fileID: 0}
+  backgroundImage: {fileID: 21300000, guid: 15f51d61130501947809b9c538216a66, type: 3}
   hpChange: 0
   goldChange: 0
-  itemToGive: 
+  attackChange: 0
+  defenseChange: 0
+  maxHpChange: 0
+  itemToGive: {fileID: 0}
   enemy: {fileID: 0}
   victoryNode: {fileID: 0}
   defeatNode: {fileID: 0}
@@ -32,24 +35,25 @@ MonoBehaviour:
     randomNextNodes:
     - {fileID: 11400000, guid: 57dcbcd3d45d2f14ba6578db80323067, type: 2}
     - {fileID: 11400000, guid: a8a9548946958ad46825536dbb24de16, type: 2}
-    - {fileID: 11400000, guid: 9f4b2795f5930e9488d2b37dca8d313f, type: 2}
-    requiredItem: 
+    requiredItem: {fileID: 0}
+    requiredItemCount: 1
     requiredGold: 0
     requiredEventId: 
     hpChange: 0
     goldChange: 0
-    itemToGive: 
-    itemToRemove: 
+    itemToGive: {fileID: 0}
+    itemGiveAmount: 0
+    itemToRemove: {fileID: 0}
+    itemRemoveAmount: 0
     equipmentToGive: {fileID: 0}
     equipImmediately: 0
     hideAfterComplete: 0
     completeEventId: 
     requiredCountEventId: 
-    hideAfterCountEventId: 
     requiredCount: 0
+    hideAfterCountEventId: 
     hideAfterCount: 0
-    itemGiveAmount: 0
-    itemRemoveAmount: 0
+    hideAfterEventId: 
   eventId: 
   runOnlyOnce: 0
   characterSprite: {fileID: 0}

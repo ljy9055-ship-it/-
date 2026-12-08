@@ -199,10 +199,10 @@ MonoBehaviour:
     randomNextNodes: []
     requiredItem: {fileID: 0}
     requiredItemCount: 1
-    requiredGold: 50
+    requiredGold: 0
     requiredEventId: 0309
     hpChange: 0
-    goldChange: -50
+    goldChange: 0
     itemToGive: {fileID: 0}
     itemGiveAmount: 1
     itemToRemove: {fileID: 0}

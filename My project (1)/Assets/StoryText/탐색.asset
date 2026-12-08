@@ -13,13 +13,16 @@ MonoBehaviour:
   m_Name: "\uD0D0\uC0C9"
   m_EditorClassIdentifier: 
   itemGiveAmount: 1
-  nodeType: 0
+  nodeType: 1
   nextNode: {fileID: 0}
   nodeId: 0701
   storyText: "\uC5B4\uB514\uB85C \uAC08\uAE4C?"
   backgroundImage: {fileID: 21300000, guid: 15f51d61130501947809b9c538216a66, type: 3}
   hpChange: 0
   goldChange: 0
+  attackChange: 0
+  defenseChange: 0
+  maxHpChange: 0
   itemToGive: {fileID: 0}
   enemy: {fileID: 0}
   victoryNode: {fileID: 0}
@@ -49,8 +52,8 @@ MonoBehaviour:
     hideAfterCountEventId: 
     hideAfterCount: 0
     hideAfterEventId: 
-  - buttonText: "\uC1FC\uD551\uBAB0\uB85C \uAC04\uB2E4"
-    nextNode: {fileID: 11400000, guid: 82f3e53c2e900e84cb2f9b39b6a90ba7, type: 2}
+  - buttonText: "\uD3D0\uBCD1\uC6D0\uC73C\uB85C \uAC04\uB2E4"
+    nextNode: {fileID: 11400000, guid: eed74133b13c2204ebdb2b9fccd40be8, type: 2}
     useRandomNextNode: 0
     randomNextNodes: []
     requiredItem: {fileID: 0}
@@ -72,12 +75,12 @@ MonoBehaviour:
     hideAfterCountEventId: 
     hideAfterCount: 0
     hideAfterEventId: 
-  - buttonText: "\uD3D0\uBCD1\uC6D0\uC73C\uB85C \uAC04\uB2E4"
-    nextNode: {fileID: 11400000, guid: eed74133b13c2204ebdb2b9fccd40be8, type: 2}
+  - buttonText: "\uB3CC\uC544\uAC04\uB2E4"
+    nextNode: {fileID: 11400000, guid: eb5e5d7c00e39e043bf8cfbd6a344621, type: 2}
     useRandomNextNode: 0
     randomNextNodes: []
     requiredItem: {fileID: 0}
-    requiredItemCount: 1
+    requiredItemCount: 0
     requiredGold: 0
     requiredEventId: 
     hpChange: 0

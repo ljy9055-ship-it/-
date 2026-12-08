@@ -21,6 +21,9 @@ MonoBehaviour:
   backgroundImage: {fileID: 21300000, guid: e15a6225b6b26394e91d9f016525ea1a, type: 3}
   hpChange: 0
   goldChange: 0
+  attackChange: 0
+  defenseChange: 0
+  maxHpChange: 0
   itemToGive: {fileID: 0}
   enemy: {fileID: 0}
   victoryNode: {fileID: 0}
@@ -29,7 +32,7 @@ MonoBehaviour:
   choices:
   - buttonText: "\uB098\uC544\uAC04\uB2E4"
     nextNode: {fileID: 11400000, guid: 3535e57130725ec45a808199871544f2, type: 2}
-    useRandomNextNode: 0
+    useRandomNextNode: 1
     randomNextNodes:
     - {fileID: 11400000, guid: 3535e57130725ec45a808199871544f2, type: 2}
     - {fileID: 11400000, guid: dc2779df6dfd30e48936a9fcfd1f4247, type: 2}
