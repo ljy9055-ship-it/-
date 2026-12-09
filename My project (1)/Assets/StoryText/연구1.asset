@@ -52,6 +52,29 @@ MonoBehaviour:
     hideAfterCountEventId: 
     hideAfterCount: 0
     hideAfterEventId: 
+  - buttonText: "\uBB34\uAE30 \uC5F0\uAD6C(300\uACE8\uB4DC)"
+    nextNode: {fileID: 11400000, guid: f9b656c6bac57874aa3f1a2472365ff3, type: 2}
+    useRandomNextNode: 0
+    randomNextNodes: []
+    requiredItem: {fileID: 0}
+    requiredItemCount: 0
+    requiredGold: 300
+    requiredEventId: 
+    hpChange: 0
+    goldChange: -300
+    itemToGive: {fileID: 0}
+    itemGiveAmount: 0
+    itemToRemove: {fileID: 0}
+    itemRemoveAmount: 0
+    equipmentToGive: {fileID: 0}
+    equipImmediately: 0
+    hideAfterComplete: 1
+    completeEventId: 
+    requiredCountEventId: 
+    requiredCount: 0
+    hideAfterCountEventId: 
+    hideAfterCount: 0
+    hideAfterEventId: 
   - buttonText: "\uB3CC\uC544\uAC04\uB2E4"
     nextNode: {fileID: 11400000, guid: eb5e5d7c00e39e043bf8cfbd6a344621, type: 2}
     useRandomNextNode: 0
