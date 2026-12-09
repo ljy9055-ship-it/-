@@ -29,7 +29,7 @@ MonoBehaviour:
   defeatNode: {fileID: 0}
   escapeNode: {fileID: 0}
   choices:
-  - buttonText: "\uD1B5\uC2E0\uC7A5\uBE44(\uC5D4\uB529) 1000\uACE8\uB4DC"
+  - buttonText: "\uD1B5\uC2E0\uC7A5\uBE44(\uC5D4\uB529 1000\uACE8\uB4DC)"
     nextNode: {fileID: 11400000, guid: f3cdaf1484855704396e35165fd16c44, type: 2}
     useRandomNextNode: 0
     randomNextNodes: []
@@ -38,30 +38,7 @@ MonoBehaviour:
     requiredGold: 1000
     requiredEventId: 
     hpChange: 0
-    goldChange: 0
-    itemToGive: {fileID: 0}
-    itemGiveAmount: 0
-    itemToRemove: {fileID: 0}
-    itemRemoveAmount: 0
-    equipmentToGive: {fileID: 0}
-    equipImmediately: 0
-    hideAfterComplete: 1
-    completeEventId: 
-    requiredCountEventId: 
-    requiredCount: 0
-    hideAfterCountEventId: 
-    hideAfterCount: 0
-    hideAfterEventId: 
-  - buttonText: "\uBB34\uAE30 \uC5F0\uAD6C(300\uACE8\uB4DC)"
-    nextNode: {fileID: 11400000, guid: f9b656c6bac57874aa3f1a2472365ff3, type: 2}
-    useRandomNextNode: 0
-    randomNextNodes: []
-    requiredItem: {fileID: 0}
-    requiredItemCount: 0
-    requiredGold: 300
-    requiredEventId: 
-    hpChange: 0
-    goldChange: 0
+    goldChange: -1000
     itemToGive: {fileID: 0}
     itemGiveAmount: 0
     itemToRemove: {fileID: 0}
